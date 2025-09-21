@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "best_yoga": "Have the best",
+  "best_yoga_experience": "Yoga Experience",
+  "best_yoga_description" : "Transform your body and mind with our comprehensive yoga app. Discover expert-led classes, personalized routines",
+  "start_journey" : "Start Journey",
+  "enter_your_name": "Enter Your Name",
+  "ok" : "OK",
+  "yourname" : "Your name",
+  "name_error": "Name cannot be empty",
+  "namaste": "Namaste,",
+   "profile_name": "Change Profile Name",
+    "change_language": "Change Language",
+    "reminders" : "Set Reminders" ,
+     "hi" : "Hi," 
+
+}
